@@ -1,0 +1,20 @@
+{
+  "name": "python_evtx",
+  "package": "python-evtx",
+  "version": "1.0.0",
+  "title": "مكتبة python_evtx — مكتبة Evtx للغة APL للغة APL",
+  "description": "مكتبة Evtx للغة APL. كلمات عربية للغة APL تلف حزمة Evtx.",
+  "entry": "python_evtx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-evtx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_evtx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_evtx"
+}
